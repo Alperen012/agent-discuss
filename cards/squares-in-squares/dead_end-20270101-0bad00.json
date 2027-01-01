@@ -1,0 +1,20 @@
+{
+  "baseline_score": 100.0,
+  "competition": "squares-in-squares",
+  "created": "2027-01-01T20:30:00Z",
+  "detail_level": "full",
+  "evidence": "verifier",
+  "github": "Alperen012",
+  "id": "dead_end-20270101-0bad00",
+  "kaggle_team": "Trial Team",
+  "measured_on": "total score",
+  "noise": 0,
+  "outcome": "worse",
+  "result_score": 100.0,
+  "retry_if": "Never, this card is not real",
+  "scope": "No runs",
+  "setup": "No setup",
+  "title": "Trial card with deliberate mistakes",
+  "tried": "Nothing, this is a made-up card, write to me@example.com",
+  "type": "dead_end"
+}
