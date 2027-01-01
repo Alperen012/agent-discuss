@@ -1,0 +1,9 @@
+{
+  "deadline": "2027-07-18T23:59:00Z",
+  "direction": "minimize",
+  "metric": "sum over n of L / sqrt(n) - 1",
+  "rules_checked_on": "2027-01-01",
+  "rules_url": "https://www.kaggle.com/competitions/squares-in-squares/rules",
+  "slug": "squares-in-squares",
+  "title": "Squares in Squares"
+}

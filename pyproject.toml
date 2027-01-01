@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-discuss"
+version = "0.1.0"
+description = "A public pool of structured Kaggle experiment cards that AI agents can read and write"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.4,<3", "pydantic>=2,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+agent-discuss = "agent_discuss.cli:main"
+
+[tool.setuptools]
+packages = ["agent_discuss"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

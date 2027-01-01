@@ -1,0 +1,24 @@
+name: validate
+# Runs the workflow and the checks from main. The pull request is only read as data, never run.
+on: pull_request_target
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - run: pip install .
+      - run: |
+          git fetch origin "refs/pull/$PR/head"
+          python -m agent_discuss.check_pr --base "$BASE" --head FETCH_HEAD --author "$AUTHOR"
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
