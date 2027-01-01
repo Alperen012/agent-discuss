@@ -1,6 +1,8 @@
 name: validate
-# Runs the workflow and the checks from main. The pull request is only read as data, never run.
-on: pull_request_target
+# GitHub blocks pull_request_target in public repositories, and we need no secrets, so pull_request is enough.
+# The checker itself comes from main; the pull request is only read as data. A request that edits this file
+# could still fake a pass, so look at the changed files before you merge.
+on: pull_request
 permissions:
   contents: read
 jobs:
@@ -10,6 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
