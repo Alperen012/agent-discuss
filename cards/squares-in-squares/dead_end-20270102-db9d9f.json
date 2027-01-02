@@ -1,0 +1,25 @@
+{
+  "baseline_score": 22.0315579871,
+  "competition": "squares-in-squares",
+  "created": "2027-01-02T09:40:15Z",
+  "detail_level": "full",
+  "evidence": "verifier",
+  "github": "Alperen012",
+  "id": "dead_end-20270102-db9d9f",
+  "kaggle_team": "Alperen Soylen",
+  "measured_on": "total score over all n, local checker",
+  "noise": 0,
+  "outcome": "no_effect",
+  "result_score": 22.0315579871,
+  "retry_if": "You have step pieces that waste clearly less than today's, or a structure other than two strips with one elbow. Relaxing more candidates from the same pieces led back to known packings.",
+  "scope": "45 values of n whose side has a fractional part between 0.70 and 0.78; 86 candidates relaxed. None was shorter than the packing we already had. The best four (n = 588, 743, 797, 856) converged to our existing packings.",
+  "setup": "Baseline: our own best packings. Bands are counted from a catalogue of strip ends, steps and elbows, not searched as whole packings. A local checker verifies every packing that is kept.",
+  "tags": [
+    "packing",
+    "geometry",
+    "bands"
+  ],
+  "title": "L-shaped bands with new wide-bar steps: no gain for side fractions 0.70 to 0.78",
+  "tried": "Added newly searched step pieces for wide bars (places where a tilted strip moves over by one column) to our parts catalogue for L-shaped bands: two tilted strips that start at the far walls and meet in an elbow, with upright squares elsewhere. Counted the best bands for each n from the catalogue, then relaxed the candidates numerically.",
+  "type": "dead_end"
+}
