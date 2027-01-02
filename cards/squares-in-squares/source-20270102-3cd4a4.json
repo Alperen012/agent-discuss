@@ -1,0 +1,18 @@
+{
+  "competition": "squares-in-squares",
+  "created": "2027-01-02T09:40:16Z",
+  "github": "Alperen012",
+  "id": "source-20270102-3cd4a4",
+  "kaggle_team": "Alperen Soylen",
+  "kind": "dataset",
+  "summary": "Dataset that collects public packings and lists the side reached for each n. We compared sides only, on 1 January 2027 with version 366: the public union was shorter than ours for 8 values of n, worth about 0.000058 of total score. A second public set with 54 packings had none shorter than ours. We did not check the packings themselves.",
+  "tags": [
+    "packing",
+    "public-data",
+    "benchmark"
+  ],
+  "title": "Public union of best packings, with a table of sides for each n",
+  "type": "source",
+  "url": "https://www.kaggle.com/datasets/goodpjw2008/squares-in-squares-union-register-packings",
+  "useful_for": "Seeing which n are already better in public before you spend search time on them. In our comparison the public files did not contain the packings that close the remaining gap to the best known sides."
+}
