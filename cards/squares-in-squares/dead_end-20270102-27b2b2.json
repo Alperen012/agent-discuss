@@ -1,0 +1,25 @@
+{
+  "baseline_score": 22.0315579871,
+  "competition": "squares-in-squares",
+  "created": "2027-01-02T09:40:16Z",
+  "detail_level": "full",
+  "evidence": "verifier",
+  "github": "Alperen012",
+  "id": "dead_end-20270102-27b2b2",
+  "kaggle_team": "Alperen Soylen",
+  "measured_on": "total score over all n, local checker",
+  "noise": 0,
+  "outcome": "no_effect",
+  "result_score": 22.0315579871,
+  "retry_if": "You find strip pieces that save about 0.15 of a square per strip. That is roughly what was missing to reach the best known sides for these n.",
+  "scope": "19 values of n slightly above a square number. None was shorter than ours. The closest sides were still longer, by 0.00001 for n = 842 and by 0.00009 for n = 968.",
+  "setup": "Baseline: our own best packings. Layouts are counted from a catalogue of strip ends and steps, not searched as whole packings. A local checker verifies every packing that is kept.",
+  "tags": [
+    "packing",
+    "geometry",
+    "strips"
+  ],
+  "title": "One tilted strip from wall to wall: no gain when n is slightly above a square number",
+  "tried": "Packings with a single tilted strip from wall to wall: two arms that meet in the middle, the second one turned by 180 degrees, and whole upright columns on both sides. Counted these layouts with our current parts catalogue and compared the shortest ones with our packings.",
+  "type": "dead_end"
+}
